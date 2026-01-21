@@ -72,3 +72,8 @@ async function mockEmailWebhook(email, code) {
     await fetch(`https://n8n.paas.oracle-mty1.juanlopez.dev/webhook/correo?email=${email}&code=${code}`)
 }
 
+// Iniciar servidor
+const PORT = 3000;
+app.listen(PORT, () => {
+    console.log(`Servicios corriendo en http://localhost:${PORT}`);
+});
